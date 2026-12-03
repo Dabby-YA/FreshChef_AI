@@ -1,28 +1,28 @@
 <!doctype html>
 <html lang="zh-Hant">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width,initial-scale=1">
-        <title>FreshChef AI</title>
-        <link rel="stylesheet" href="style.css" >
-    </head>
-    <body>
-        <aside>
-            <h1>🌱 FreshChef <em>AI</em></h1><small>把新鮮留在每一天</small>
-            <nav id="nav"></nav>
-            <footer>KITCHEN JOURNAL · 互動展示版</footer>
-        </aside>
-        <main>
-            <header><span>我的家庭 / KITCHEN JOURNAL · 本機展示</span>
-                <div class="bar"><button onclick="go(6)">👤 家庭設定</button><span id="memberName" class="muted"></span><button
-                        id="loginBtn" onclick="auth()">登入</button><button id="registerBtn"
-                        onclick="auth(true)">註冊</button><button id="logoutBtn" onclick="logout()" hidden>登出</button></div>
-            </header>
-            <div id="app"></div>
-        </main>
-        <dialog id="modal"></dialog>
-        <dialog id="authModal" aria-labelledby="authTitle"></dialog>
-        <div id="toast"></div>
-        <script src="JavaScript.js"></script>
-    </body>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>FreshChef AI</title>
+    <link rel="stylesheet" href="style.css" >
+</head>
+<body>
+    <aside>
+        <h1>🌱 FreshChef <em>AI</em></h1><small>把新鮮留在每一天</small>
+        <nav id="nav"></nav>
+        <footer>KITCHEN JOURNAL · 互動展示版</footer>
+    </aside>
+    <main>
+        <header><span>我的家庭 / KITCHEN JOURNAL · 本機展示</span>
+            <div class="bar"><button onclick="go(6)">👤 家庭設定</button><span id="memberName" class="muted"></span><button
+                    id="loginBtn" onclick="auth()">登入</button><button id="registerBtn"
+                    onclick="auth(true)">註冊</button><button id="logoutBtn" onclick="logout()" hidden>登出</button></div>
+        </header>
+        <div id="app"></div>
+    </main>
+    <dialog id="modal"></dialog>
+    <dialog id="authModal" aria-labelledby="authTitle"></dialog>
+    <div id="toast"></div>
+    <script src="JavaScript.js"></script>
+</body>
 </html>
