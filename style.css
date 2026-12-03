@@ -665,3 +665,54 @@ footer {
 [hidden] {
     display: none !important
 }
+
+#authModal.register-wide {
+    width: min(680px, calc(100% - 32px));
+    max-height: 94vh;
+    max-height: 94dvh;
+    padding: 32px 40px
+}
+
+#authModal.register-wide h2 {
+    font-size: 30px;
+    margin: 12px 0 20px
+}
+
+#authModal.register-wide form {
+    gap: 18px
+}
+
+#authModal.register-wide label {
+    font-size: 16px;
+    gap: 8px
+}
+
+#authModal.register-wide input {
+    min-height: 46px;
+    font-size: 16px;
+    padding: 12px
+}
+
+#authModal.register-wide form button {
+    min-height: 46px;
+    font-size: 16px
+}
+
+#authModal.register-wide form .primary {
+    margin-top: 8px
+}
+
+@media(max-width:600px) {
+    #authModal.register-wide {
+        padding: 20px;
+        width: calc(100% - 24px)
+    }
+
+    #authModal.register-wide h2 {
+        font-size: 24px
+    }
+
+    #authModal.register-wide form {
+        gap: 14px
+    }
+}
